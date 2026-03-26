@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 56.854 s <<< FAILURE! - in TestSuite
+com.Tests.LoginTests.loginTest[Test, test123](2)  Time elapsed: 6.625 s  <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at com.Tests.LoginTests.loginTest(LoginTests.java:25)
+
